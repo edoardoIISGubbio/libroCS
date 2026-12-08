@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <!-- autoIndex requires="FetchAPI" group="javascript" coords="80,60" -->
 <!-- changelog 2025-02-26 inserito capitolo -->
+<!-- changelog 2026-12-09 aggiunto link per leaflet. -->
 <html xmlns="http://www.w3.org/1999/xhtml">
    <head>
    	<meta charset="UTF-8"/>
@@ -20,12 +21,12 @@
     <h2>Mappe</h2>
 
     <p>Come al solito le alternative disponibili sono molte, una è quella più nota:
-    Google Maps. È utilizzabile anche in altri siti ma è proprietaria e 
+    Google Maps. È utilizzabile anche in altri siti ma è proprietaria e
     bisogna registrarsi presso Google per cui faremo soltanto un accenno alla fine.</p>
     <p>Qualche indicazione in più la daremo per leaflet e openlayers,
     la prima è molto semplice da usare mentre la seconda è molto più versatile.</p>
 
-    <h3>Leaflet</h3>
+    <h3><a href="https://leafletjs.com/">Leaflet</a></h3>
 
     <p>Per avere una mappa visualizzata all'interno di un elemento HTML
     ce la possiamo cavare con una manciata di righe di codice:></p>
@@ -92,7 +93,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 <pre><code>
 const segnalino = L.marker([43.35160018000546, 12.565156706685794]);
 segnalino.addTo(map);
-segnalino.bindPopup("IIS Cassata Gattapone,&lt;br/&gt;sede Cassata"); 
+segnalino.bindPopup("IIS Cassata Gattapone,&lt;br/&gt;sede Cassata");
 </code></pre>
 
     <p>Anche questo di solito viene scritto in una forma più compatta:</p>
